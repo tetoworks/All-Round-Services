@@ -124,7 +124,18 @@ header{min-height:64vh}
 .tags span{border:1px solid var(--line);padding:2px 10px;font-size:.72rem}
 @media (max-width:640px){header{min-height:60vh}header .wrap{padding-top:56px;padding-bottom:56px}}
 a.card{display:block;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease}
-a.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.card .creator-avatar:hover{transform:translateY(-6px) rotate(2deg)}
+@media (max-width:640px){
+  .creators{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .card{padding:14px 8px;font-size:.75rem}
+  .card .creator-avatar{width:80px;height:108px;margin-bottom:8px}
+  .card .profile-name{font-size:1.1rem}
+  .card .profile-name span{display:block;font-size:.7rem}
+  .card .profile-catch{font-size:.68rem;line-height:1.6}
+  .card .tags{gap:4px}
+  .card .tags span{padding:1px 6px;font-size:.62rem}
+  .card .btn{padding:8px;font-size:.7rem}
+}
 </style>
 </head>
 <body>

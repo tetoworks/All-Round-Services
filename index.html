@@ -137,6 +137,7 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
   .card .tags span{padding:1px 6px;font-size:.62rem}
   .card .btn{padding:8px;font-size:.7rem}
 }
+a.card.lift{transform:translateY(-8px);box-shadow:0 14px 28px rgba(0,0,0,.14)}
 </style>
 </head>
 <body>
@@ -175,5 +176,18 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
 </main>
 
 <footer>© つくりば</footer>
+<script>
+// スマホはカーソルがないので、タップしたら浮かせてからページを開く
+if (matchMedia("(hover: none)").matches) {
+  for (const card of document.querySelectorAll("a.card")) {
+    card.addEventListener("click", e => {
+      e.preventDefault();
+      card.classList.add("lift");
+      setTimeout(() => { location.href = card.href; }, 300);
+    });
+  }
+  addEventListener("pageshow", () => document.querySelectorAll(".lift").forEach(c => c.classList.remove("lift")));
+}
+</script>
 </body>
 </html>

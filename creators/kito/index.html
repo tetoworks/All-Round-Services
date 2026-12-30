@@ -50,7 +50,7 @@ h2{font-size:2rem;letter-spacing:.1em;line-height:1.2;margin-bottom:32px;color:#
 h2::first-letter{color:var(--primary)}
 h2 small{margin-top:6px;letter-spacing:.1em;color:var(--sub)}
 .item{display:flex;gap:20px;padding:28px 0;border-top:1px solid var(--line);transition:transform .3s ease,padding-left .3s ease,background .3s ease}
-.item:hover{transform:translateX(6px);padding-left:12px;background:rgba(255,255,255,.55)}
+a.item:hover{transform:translateX(6px);padding-left:12px;background:rgba(255,255,255,.55)}
 .num{font-size:.8rem;color:var(--sub);padding-top:4px}
 .item>div{flex:1}
 .service-intro{max-width:680px;margin:-8px 0 28px;color:var(--sub);font-size:.88rem;line-height:1.8}
@@ -123,6 +123,12 @@ footer{padding:32px 20px;text-align:center;background:#222;color:var(--white-tex
 .profile-box .profile-links{flex-direction:row;flex-wrap:wrap;gap:8px;margin-top:8px}
 .profile-box p.sns-note{margin-top:14px;color:var(--sub)}
 a.row,a.item{text-decoration:none;color:inherit}
+.profile-box .profile-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:14px 8px;max-width:420px}
+.profile-box a.profile-link{display:flex;flex-direction:column;align-items:center;gap:6px;padding:0;background:none;color:var(--text);font-size:.66rem;font-weight:600;text-align:center}
+.profile-box a.profile-link:hover{background:none;color:var(--text);box-shadow:none}
+.sns-icon{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:#222;color:#fff}
+.sns-icon img,.sns-icon svg{width:22px;height:22px}
+.sns-icon img{filter:invert(1)}
 </style>
 </head>
 <body>
@@ -152,13 +158,13 @@ a.row,a.item{text-decoration:none;color:inherit}
       <p>MV制作・動画編集・撮影・音響・照明に対応するマルチクリエイターです。撮影から編集まで、作品のイメージに合わせて対応します。撮った素材の編集だけのご依頼も大歓迎です。</p>
       <p class="sns-title">SNS</p>
       <div class="profile-links">
-        <a class="profile-link" href="https://x.com/Teto_since0423" target="_blank" rel="noopener">X（本アカ）</a>
-        <a class="profile-link" href="https://x.com/Teto_sub2025" target="_blank" rel="noopener">X（サブ）</a>
-        <a class="profile-link" href="https://youtube.com/@nekoteto" target="_blank" rel="noopener">YouTube</a>
-        <a class="profile-link" href="https://twitcasting.tv/teto_since0423" target="_blank" rel="noopener">ツイキャス</a>
-        <a class="profile-link" href="https://www.tiktok.com/@yukiyuki.012" target="_blank" rel="noopener">TikTok</a>
-        <a class="profile-link" href="https://www.instagram.com/teto.kagayaki" target="_blank" rel="noopener">Instagram</a>
-        <a class="profile-link" href="https://marshmallow-qa.com/kmhhke97l3pyntw" target="_blank" rel="noopener">マシュマロ</a>
+        <a class="profile-link" href="https://x.com/Teto_since0423" target="_blank" rel="noopener"><span class="sns-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/x.svg" alt=""></span><span>X（本アカ）</span></a>
+        <a class="profile-link" href="https://x.com/Teto_sub2025" target="_blank" rel="noopener"><span class="sns-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/x.svg" alt=""></span><span>X（サブ）</span></a>
+        <a class="profile-link" href="https://youtube.com/@nekoteto" target="_blank" rel="noopener"><span class="sns-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/youtube.svg" alt=""></span><span>YouTube</span></a>
+        <a class="profile-link" href="https://twitcasting.tv/teto_since0423" target="_blank" rel="noopener"><span class="sns-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M7.8 16.2a6 6 0 0 1 0-8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 19.1a10 10 0 0 1 0-14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></svg></span><span>ツイキャス</span></a>
+        <a class="profile-link" href="https://www.tiktok.com/@yukiyuki.012" target="_blank" rel="noopener"><span class="sns-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/tiktok.svg" alt=""></span><span>TikTok</span></a>
+        <a class="profile-link" href="https://www.instagram.com/teto.kagayaki" target="_blank" rel="noopener"><span class="sns-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/instagram.svg" alt=""></span><span>Instagram</span></a>
+        <a class="profile-link" href="https://marshmallow-qa.com/kmhhke97l3pyntw" target="_blank" rel="noopener"><span class="sns-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span>マシュマロ</span></a>
       </div>
       <p class="sns-note">制作のご相談・ご依頼は<a href="#contact">フォーム</a>へ</p>
     </div>

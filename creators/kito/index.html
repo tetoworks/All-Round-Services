@@ -115,6 +115,10 @@ footer{padding:32px 20px;text-align:center;background:#222;color:var(--white-tex
 .flow li::before{content:"0" counter(f);color:var(--sub);font-size:.75rem;margin-right:12px}
 .flow small{padding-left:28px}
 .crumbs{padding:8px 20px;font-size:.7rem;color:var(--sub);border-bottom:1px solid var(--line)}
+@media (min-width:641px){
+  .hero-visual img{width:auto;height:auto;max-width:100%;max-height:86vh;pointer-events:auto;transition:transform .35s ease}
+  .hero-visual img:hover{transform:translateY(-6px) rotate(2deg)}
+}
 </style>
 </head>
 <body>

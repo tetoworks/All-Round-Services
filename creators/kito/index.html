@@ -246,5 +246,22 @@ if (WORKS.length) {
   }
 }
 </script>
+<script>
+// ミニキャラ：パソコンはカーソルを合わせている間、スマホは押すたびに切り替え
+{
+  const img = document.querySelector(".creator-avatar");
+  const normal = img.src;
+  const other = new Image();
+  other.src = "mini2.png";
+  const show = on => { img.src = on ? other.src : normal; };
+  if (matchMedia("(hover: hover)").matches) {
+    img.addEventListener("mouseenter", () => show(true));
+    img.addEventListener("mouseleave", () => show(false));
+  } else {
+    let on = false;
+    img.addEventListener("click", () => show(on = !on));
+  }
+}
+</script>
 </body>
 </html>
